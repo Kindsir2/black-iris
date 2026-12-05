@@ -21,10 +21,14 @@ Then visit <http://localhost:8765/lily.html>.
 
 | Action | Control |
 | --- | --- |
-| Rotate | Move the pointer |
+| Rotate | Move the pointer, or drag on touch |
 | Zoom | Scroll / pinch, or `+` / `-` |
-| Reset zoom | `0` or double-click |
+| Reset view | `0`, double-click, or double-tap |
 | Pause | `Space` |
+
+Touch input is supported: drag to rotate, pinch to zoom, double-tap to
+reset. The canvas scales to the viewport and adapts to orientation
+changes.
 
 ## Details
 
