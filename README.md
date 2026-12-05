@@ -36,6 +36,8 @@ changes.
 - Procedural geometry and palette defined at the top of the script
 - Background uses a CSS radial gradient behind a transparent WebGL canvas
 - `index.html` redirects to `lily.html`, so GitHub Pages can serve it directly
+- Touch devices use a lighter point cloud, a capped render resolution, no MSAA,
+  and a simplified vertex shader to keep the frame rate smooth
 
 ## License
 
